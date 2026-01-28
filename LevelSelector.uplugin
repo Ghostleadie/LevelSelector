@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "LevelSelector",
+	"Description": "Editor-only easy level selection tools",
+	"Category": "Editor",
+	"Type": "Editor",
+	"CreatedBy": "Jack Brewer",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "LevelSelector",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
